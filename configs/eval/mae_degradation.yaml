@@ -1,0 +1,7 @@
+type: plot_task_degradation
+metrics_root: outputs/metrics
+datasets: weather,ETTm2
+models: transformer_my3b,saits_my
+groups: base,b,c
+out_png: outputs/figs/task_degradation_2x2.png
+title: 
